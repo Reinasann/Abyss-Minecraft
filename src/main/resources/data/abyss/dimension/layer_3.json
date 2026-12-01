@@ -1,0 +1,25 @@
+{
+  "type": "abyss:abyss_layer",
+  "generator": {
+    "type": "abyss:abyss_layer",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "abyss:great_fault"
+    },
+    "depth_offset": 2112,
+    "wall_block": { "Name": "minecraft:dripstone_block" },
+    "surface_block": { "Name": "minecraft:coarse_dirt" },
+    "under_block": { "Name": "minecraft:terracotta" },
+    "has_floor": false,
+    "upper_blend": {
+      "wall_block": { "Name": "minecraft:deepslate", "Properties": { "axis": "y" } },
+      "surface_block": { "Name": "minecraft:moss_block" },
+      "under_block": { "Name": "minecraft:rooted_dirt" }
+    },
+    "lower_blend": {
+      "wall_block": { "Name": "minecraft:tuff" },
+      "surface_block": { "Name": "minecraft:moss_block" },
+      "under_block": { "Name": "minecraft:mud" }
+    }
+  }
+}

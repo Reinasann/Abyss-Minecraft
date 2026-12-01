@@ -1,0 +1,28 @@
+{
+  "type": "abyss:ledge_vegetation",
+  "config": {
+    "surface": { "Name": "minecraft:snow_block" },
+    "trees": [
+      "minecraft:spruce_checked",
+      "minecraft:pine_checked",
+      "minecraft:mega_pine_checked"
+    ],
+    "tree_chance": 0.015,
+    "cover": [
+      { "Name": "minecraft:snow", "Properties": { "layers": "1" } },
+      { "Name": "minecraft:snow", "Properties": { "layers": "2" } },
+      { "Name": "minecraft:dead_bush" },
+      { "Name": "minecraft:fern" },
+      { "Name": "minecraft:small_amethyst_bud", "Properties": { "facing": "up", "waterlogged": "false" } }
+    ],
+    "cover_chance": 0.25,
+    "hanging": [
+      { "Name": "minecraft:pointed_dripstone", "Properties": { "thickness": "tip", "vertical_direction": "down", "waterlogged": "false" } },
+      { "Name": "minecraft:pointed_dripstone", "Properties": { "thickness": "tip", "vertical_direction": "down", "waterlogged": "false" } },
+      { "Name": "minecraft:pointed_dripstone", "Properties": { "thickness": "tip", "vertical_direction": "down", "waterlogged": "false" } },
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:small_amethyst_bud", "Properties": { "facing": "down", "waterlogged": "false" } }
+    ],
+    "hanging_chance": 0.032
+  }
+}

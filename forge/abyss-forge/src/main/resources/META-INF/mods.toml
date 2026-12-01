@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All-Rights-Reserved"
+
+[[mods]]
+modId="abyss"
+version="${version}"
+displayName="Abyss"
+authors="You"
+description='''
+A Made in Abyss inspired giant hole at 0,0 whose layers are separate dimensions, seamlessly stacked with Immersive Portals (Forge 1.20.1).
+'''
+
+[[dependencies.abyss]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.abyss]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.abyss]]
+    modId="imm_ptl_core"
+    mandatory=true
+    versionRange="[0.0.0,)"
+    ordering="AFTER"
+    side="BOTH"

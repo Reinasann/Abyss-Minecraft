@@ -1,0 +1,13 @@
+.gradle/
+build/
+out/
+run/
+*.iml
+.idea/
+.vscode/
+bin/
+build-log.txt
+*.log
+Mod ref/
+forge/voxy-forge/
+

@@ -1,0 +1,70 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.9,
+  "downfall": 0.95,
+  "effects": {
+    "sky_color": 5811135,
+    "fog_color": 7716040,
+    "water_color": 3003838,
+    "water_fog_color": 334901,
+    "grass_color": 5624921,
+    "foliage_color": 4506187,
+    "particle": {
+      "options": { "type": "minecraft:spore_blossom_air" },
+      "probability": 0.006
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  },
+  "spawners": {
+    "monster": [
+      { "type": "minecraft:cave_spider", "weight": 100, "minCount": 2, "maxCount": 4 },
+      { "type": "minecraft:slime", "weight": 60, "minCount": 1, "maxCount": 3 },
+      { "type": "minecraft:witch", "weight": 20, "minCount": 1, "maxCount": 2 },
+      { "type": "minecraft:creeper", "weight": 80, "minCount": 2, "maxCount": 3 }
+    ],
+    "creature": [],
+    "ambient": [
+      { "type": "minecraft:bat", "weight": 10, "minCount": 8, "maxCount": 8 }
+    ],
+    "axolotls": [
+      { "type": "minecraft:axolotl", "weight": 10, "minCount": 2, "maxCount": 4 }
+    ],
+    "underground_water_creature": [
+      { "type": "minecraft:glow_squid", "weight": 10, "minCount": 2, "maxCount": 4 }
+    ],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": []
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_gold",
+      "minecraft:ore_redstone",
+      "minecraft:ore_lapis",
+      "minecraft:ore_diamond",
+      "minecraft:ore_emerald"
+    ],
+    [],
+    [],
+    [
+      "abyss:goblet_vegetation"
+    ],
+    []
+  ]
+}

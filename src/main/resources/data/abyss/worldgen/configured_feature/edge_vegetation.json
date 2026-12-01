@@ -1,0 +1,31 @@
+{
+  "type": "abyss:ledge_vegetation",
+  "config": {
+    "surface": { "Name": "minecraft:grass_block", "Properties": { "snowy": "false" } },
+    "trees": [
+      "minecraft:spruce_checked",
+      "minecraft:pine_checked",
+      "minecraft:oak_checked",
+      "minecraft:birch_checked",
+      "minecraft:fancy_oak_checked"
+    ],
+    "tree_chance": 0.012,
+    "cover": [
+      { "Name": "minecraft:grass" },
+      { "Name": "minecraft:grass" },
+      { "Name": "minecraft:grass" },
+      { "Name": "minecraft:fern" },
+      { "Name": "minecraft:dandelion" },
+      { "Name": "minecraft:poppy" },
+      { "Name": "minecraft:azure_bluet" },
+      { "Name": "minecraft:oxeye_daisy" }
+    ],
+    "cover_chance": 0.35,
+    "hanging": [
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:cave_vines", "Properties": { "age": "25", "berries": "true" } }
+    ],
+    "hanging_chance": 0.035
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.0,
+  "downfall": 0.8,
+  "effects": {
+    "sky_color": 3361910,
+    "fog_color": 4676732,
+    "water_color": 2438252,
+    "water_fog_color": 197685,
+    "grass_color": 6724010,
+    "foliage_color": 5666472,
+    "particle": {
+      "options": { "type": "minecraft:snowflake" },
+      "probability": 0.005
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  },
+  "spawners": {
+    "monster": [
+      { "type": "minecraft:stray", "weight": 120, "minCount": 2, "maxCount": 4 },
+      { "type": "minecraft:drowned", "weight": 80, "minCount": 2, "maxCount": 4 },
+      { "type": "minecraft:enderman", "weight": 40, "minCount": 1, "maxCount": 2 }
+    ],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [
+      { "type": "minecraft:glow_squid", "weight": 12, "minCount": 2, "maxCount": 4 }
+    ],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": []
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_gold",
+      "minecraft:ore_lapis",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_large"
+    ],
+    [],
+    [],
+    [
+      "abyss:sea_vegetation"
+    ],
+    []
+  ]
+}

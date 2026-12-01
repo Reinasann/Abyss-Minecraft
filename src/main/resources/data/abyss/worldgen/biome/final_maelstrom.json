@@ -1,0 +1,60 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.3,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 1705262,
+    "fog_color": 2492986,
+    "water_color": 3741004,
+    "water_fog_color": 262956,
+    "grass_color": 4007254,
+    "foliage_color": 3481422,
+    "particle": {
+      "options": { "type": "minecraft:crimson_spore" },
+      "probability": 0.008
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  },
+  "spawners": {
+    "monster": [
+      { "type": "minecraft:enderman", "weight": 80, "minCount": 1, "maxCount": 3 },
+      { "type": "minecraft:wither_skeleton", "weight": 50, "minCount": 1, "maxCount": 3 },
+      { "type": "minecraft:warden", "weight": 5, "minCount": 1, "maxCount": 1 }
+    ],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": []
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_gold_extra"
+    ],
+    [],
+    [],
+    [
+      "abyss:maelstrom_vegetation"
+    ],
+    []
+  ]
+}

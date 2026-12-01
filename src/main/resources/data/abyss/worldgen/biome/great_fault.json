@@ -1,0 +1,62 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.1,
+  "downfall": 0.2,
+  "effects": {
+    "sky_color": 11503950,
+    "fog_color": 12292990,
+    "water_color": 4159204,
+    "water_fog_color": 329011,
+    "grass_color": 10390351,
+    "foliage_color": 9276227,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  },
+  "spawners": {
+    "monster": [
+      { "type": "minecraft:spider", "weight": 120, "minCount": 2, "maxCount": 4 },
+      { "type": "minecraft:cave_spider", "weight": 80, "minCount": 2, "maxCount": 4 },
+      { "type": "minecraft:skeleton", "weight": 90, "minCount": 2, "maxCount": 4 },
+      { "type": "minecraft:phantom", "weight": 30, "minCount": 1, "maxCount": 2 }
+    ],
+    "creature": [],
+    "ambient": [
+      { "type": "minecraft:bat", "weight": 15, "minCount": 8, "maxCount": 8 }
+    ],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": []
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_copper_large",
+      "minecraft:ore_gold",
+      "minecraft:ore_redstone",
+      "minecraft:ore_lapis",
+      "minecraft:ore_emerald"
+    ],
+    [],
+    [],
+    [
+      "abyss:fault_vegetation"
+    ],
+    []
+  ]
+}

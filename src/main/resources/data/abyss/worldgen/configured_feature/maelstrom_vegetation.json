@@ -1,0 +1,26 @@
+{
+  "type": "abyss:ledge_vegetation",
+  "config": {
+    "surface": { "Name": "minecraft:sculk" },
+    "trees": [
+      "minecraft:dark_oak_checked",
+      "minecraft:tall_mangrove_checked"
+    ],
+    "tree_chance": 0.012,
+    "cover": [
+      { "Name": "minecraft:crimson_roots" },
+      { "Name": "minecraft:warped_roots" },
+      { "Name": "minecraft:nether_sprouts" },
+      { "Name": "minecraft:crimson_fungus" },
+      { "Name": "minecraft:warped_fungus" }
+    ],
+    "cover_chance": 0.24,
+    "hanging": [
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:pointed_dripstone", "Properties": { "thickness": "tip", "vertical_direction": "down", "waterlogged": "false" } },
+      { "Name": "minecraft:weeping_vines", "Properties": { "age": "25" } }
+    ],
+    "hanging_chance": 0.035
+  }
+}

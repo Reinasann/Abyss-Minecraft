@@ -1,0 +1,25 @@
+{
+  "type": "abyss:abyss_layer",
+  "generator": {
+    "type": "abyss:abyss_layer",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "abyss:sea_of_corpses"
+    },
+    "depth_offset": 4160,
+    "wall_block": { "Name": "minecraft:blackstone" },
+    "surface_block": { "Name": "minecraft:snow_block" },
+    "under_block": { "Name": "minecraft:packed_ice" },
+    "has_floor": false,
+    "upper_blend": {
+      "wall_block": { "Name": "minecraft:tuff" },
+      "surface_block": { "Name": "minecraft:moss_block" },
+      "under_block": { "Name": "minecraft:mud" }
+    },
+    "lower_blend": {
+      "wall_block": { "Name": "minecraft:smooth_basalt" },
+      "surface_block": { "Name": "minecraft:calcite" },
+      "under_block": { "Name": "minecraft:tuff" }
+    }
+  }
+}

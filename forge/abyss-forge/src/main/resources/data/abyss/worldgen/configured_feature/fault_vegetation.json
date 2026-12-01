@@ -1,0 +1,30 @@
+{
+  "type": "abyss:ledge_vegetation",
+  "config": {
+    "surface": { "Name": "minecraft:coarse_dirt" },
+    "trees": [
+      "minecraft:acacia_checked",
+      "minecraft:birch_checked",
+      "minecraft:oak_checked"
+    ],
+    "tree_chance": 0.010,
+    "cover": [
+      { "Name": "minecraft:dead_bush" },
+      { "Name": "minecraft:dead_bush" },
+      { "Name": "minecraft:fern" },
+      { "Name": "minecraft:azalea" },
+      { "Name": "minecraft:brown_mushroom" },
+      { "Name": "minecraft:red_mushroom" }
+    ],
+    "cover_chance": 0.25,
+    "hanging": [
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:pointed_dripstone", "Properties": { "thickness": "tip", "vertical_direction": "down", "waterlogged": "false" } },
+      { "Name": "minecraft:pointed_dripstone", "Properties": { "thickness": "tip", "vertical_direction": "down", "waterlogged": "false" } },
+      { "Name": "minecraft:cave_vines", "Properties": { "age": "25", "berries": "false" } }
+    ],
+    "hanging_chance": 0.040
+  }
+}

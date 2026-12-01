@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.abyss.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ChunkGeneratorStructureMixin",
+    "ChunkSkyLightSourcesMixin",
+    "ChunkVisibilityMixin",
+    "FeatureMixin",
+    "FlowingFluidMixin",
+    "NoiseHolderMixin",
+    "SkyLightSectionStorageMixin",
+    "WorldPresetsMixin"
+  ],
+  "client": [
+    "client.ParticleEngineMixin",
+    "client.PortalRendererMixin",
+    "client.ViewAreaRendererMixin",
+    "client.VisibleSectionDiscoveryMixin",
+    "client.WorldCreationUiStateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

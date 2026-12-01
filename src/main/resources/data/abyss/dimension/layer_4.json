@@ -1,0 +1,25 @@
+{
+  "type": "abyss:abyss_layer",
+  "generator": {
+    "type": "abyss:abyss_layer",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "abyss:goblet_of_giants"
+    },
+    "depth_offset": 3136,
+    "wall_block": { "Name": "minecraft:tuff" },
+    "surface_block": { "Name": "minecraft:moss_block" },
+    "under_block": { "Name": "minecraft:mud" },
+    "has_floor": false,
+    "upper_blend": {
+      "wall_block": { "Name": "minecraft:dripstone_block" },
+      "surface_block": { "Name": "minecraft:coarse_dirt" },
+      "under_block": { "Name": "minecraft:terracotta" }
+    },
+    "lower_blend": {
+      "wall_block": { "Name": "minecraft:blackstone" },
+      "surface_block": { "Name": "minecraft:snow_block" },
+      "under_block": { "Name": "minecraft:packed_ice" }
+    }
+  }
+}

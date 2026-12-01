@@ -1,0 +1,20 @@
+{
+  "type": "abyss:abyss_layer",
+  "generator": {
+    "type": "abyss:abyss_layer",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "abyss:final_maelstrom"
+    },
+    "depth_offset": 6208,
+    "wall_block": { "Name": "minecraft:deepslate", "Properties": { "axis": "y" } },
+    "surface_block": { "Name": "minecraft:sculk" },
+    "under_block": { "Name": "minecraft:blackstone" },
+    "has_floor": true,
+    "upper_blend": {
+      "wall_block": { "Name": "minecraft:smooth_basalt" },
+      "surface_block": { "Name": "minecraft:calcite" },
+      "under_block": { "Name": "minecraft:tuff" }
+    }
+  }
+}

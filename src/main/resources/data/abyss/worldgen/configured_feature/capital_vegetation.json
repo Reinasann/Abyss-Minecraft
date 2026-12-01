@@ -1,0 +1,27 @@
+{
+  "type": "abyss:ledge_vegetation",
+  "config": {
+    "surface": { "Name": "minecraft:calcite" },
+    "trees": [
+      "minecraft:cherry_checked",
+      "minecraft:fancy_oak_checked",
+      "minecraft:birch_checked"
+    ],
+    "tree_chance": 0.016,
+    "cover": [
+      { "Name": "minecraft:oxeye_daisy" },
+      { "Name": "minecraft:azure_bluet" },
+      { "Name": "minecraft:white_tulip" },
+      { "Name": "minecraft:lily_of_the_valley" },
+      { "Name": "minecraft:fern" }
+    ],
+    "cover_chance": 0.26,
+    "hanging": [
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:pointed_dripstone", "Properties": { "thickness": "tip", "vertical_direction": "down", "waterlogged": "false" } },
+      { "Name": "minecraft:cave_vines", "Properties": { "age": "25", "berries": "false" } }
+    ],
+    "hanging_chance": 0.035
+  }
+}

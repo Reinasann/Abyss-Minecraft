@@ -1,0 +1,25 @@
+{
+  "type": "abyss:abyss_layer",
+  "generator": {
+    "type": "abyss:abyss_layer",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "abyss:capital_of_the_unreturned"
+    },
+    "depth_offset": 5184,
+    "wall_block": { "Name": "minecraft:smooth_basalt" },
+    "surface_block": { "Name": "minecraft:calcite" },
+    "under_block": { "Name": "minecraft:tuff" },
+    "has_floor": false,
+    "upper_blend": {
+      "wall_block": { "Name": "minecraft:blackstone" },
+      "surface_block": { "Name": "minecraft:snow_block" },
+      "under_block": { "Name": "minecraft:packed_ice" }
+    },
+    "lower_blend": {
+      "wall_block": { "Name": "minecraft:deepslate", "Properties": { "axis": "y" } },
+      "surface_block": { "Name": "minecraft:sculk" },
+      "under_block": { "Name": "minecraft:blackstone" }
+    }
+  }
+}

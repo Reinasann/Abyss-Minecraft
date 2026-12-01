@@ -1,0 +1,32 @@
+{
+  "type": "abyss:ledge_vegetation",
+  "config": {
+    "surface": { "Name": "minecraft:moss_block" },
+    "trees": [
+      "minecraft:dark_oak_checked",
+      "minecraft:fancy_oak_checked",
+      "minecraft:mega_spruce_checked",
+      "minecraft:spruce_checked"
+    ],
+    "tree_chance": 0.035,
+    "cover": [
+      { "Name": "minecraft:grass" },
+      { "Name": "minecraft:fern" },
+      { "Name": "minecraft:fern" },
+      { "Name": "minecraft:moss_carpet" },
+      { "Name": "minecraft:moss_carpet" },
+      { "Name": "minecraft:azalea" },
+      { "Name": "minecraft:flowering_azalea" }
+    ],
+    "cover_chance": 0.45,
+    "hanging": [
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:hanging_roots", "Properties": { "waterlogged": "false" } },
+      { "Name": "minecraft:cave_vines", "Properties": { "age": "25", "berries": "true" } },
+      { "Name": "minecraft:spore_blossom" }
+    ],
+    "hanging_chance": 0.065
+  }
+}

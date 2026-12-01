@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "abyss",
+  "version": "${version}",
+  "name": "Abyss",
+  "description": "A Made in Abyss inspired giant hole at 0,0 whose layers are separate dimensions, seamlessly stacked with Immersive Portals.",
+  "authors": ["You"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.abyss.AbyssMod"],
+    "client": ["com.abyss.client.AbyssClient"]
+  },
+  "mixins": [
+    "abyss.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "imm_ptl_core": "*"
+  }
+}
